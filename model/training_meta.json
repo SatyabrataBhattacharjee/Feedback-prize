@@ -1,0 +1,12 @@
+{
+  "model_name": "microsoft/deberta-v3-base",
+  "task": "Feedback Prize \u2013 Token Classification",
+  "max_len": 1024,
+  "epochs": 3,
+  "train_token_acc": 0.7129,
+  "val_token_acc": 0.6859,
+  "optimizer": "AdamW",
+  "learning_rate": 2e-05,
+  "batch_size": 1,
+  "notes": "Baseline model without class weighting or decoding heuristics"
+}
