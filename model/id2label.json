@@ -1,0 +1,17 @@
+{
+  "0": "O",
+  "1": "B-Lead",
+  "2": "I-Lead",
+  "3": "B-Position",
+  "4": "I-Position",
+  "5": "B-Claim",
+  "6": "I-Claim",
+  "7": "B-Counterclaim",
+  "8": "I-Counterclaim",
+  "9": "B-Rebuttal",
+  "10": "I-Rebuttal",
+  "11": "B-Evidence",
+  "12": "I-Evidence",
+  "13": "B-Concluding Statement",
+  "14": "I-Concluding Statement"
+}
